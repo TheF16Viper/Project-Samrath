@@ -1,0 +1,66 @@
+[
+  {"state": "Maharashtra", "district_name": "Pune", "crop_year": 2023, "season": "Kharif", "crop": "Rice", "area_": 1200, "production_": 3500, "geographic_region": "Western India"},
+  {"state": "Maharashtra", "district_name": "Pune", "crop_year": 2022, "season": "Kharif", "crop": "Rice", "area_": 1100, "production_": 3500, "geographic_region": "Western India"},
+  {"state": "Maharashtra", "district_name": "Pune", "crop_year": 2021, "season": "Kharif", "crop": "Rice", "area_": 900, "production_": 3500, "geographic_region": "Western India"},
+  {"state": "Maharashtra", "district_name": "Nashik", "crop_year": 2023, "season": "Rabi", "crop": "Wheat", "area_": 900, "production_": 2200, "geographic_region": "Western India"},
+  {"state": "Maharashtra", "district_name": "Nagpur", "crop_year": 2022, "season": "Kharif", "crop": "Cotton", "area_": 1500, "production_": 4100, "geographic_region": "Western India"},
+  {"state": "Maharashtra", "district_name": "Aurangabad", "crop_year": 2021, "season": "Rabi", "crop": "Sugarcane", "area_": 1300, "production_": 9800, "geographic_region": "Western India"},
+  {"state": "Maharashtra", "district_name": "Pune", "crop_year": 2020, "season": "Kharif", "crop": "Rice", "area_": 1100, "production_": 3300, "geographic_region": "Western India"},
+  {"state": "Maharashtra", "district_name": "Nashik", "crop_year": 2019, "season": "Rabi", "crop": "Wheat", "area_": 880, "production_": 2100, "geographic_region": "Western India"},
+
+  {"state": "Karnataka", "district_name": "Belagavi", "crop_year": 2023, "season": "Kharif", "crop": "Rice", "area_": 1500, "production_": 4200, "geographic_region": "Southern India"},
+  {"state": "Karnataka", "district_name": "Belagavi", "crop_year": 2022, "season": "Kharif", "crop": "Rice", "area_": 1400, "production_": 4200, "geographic_region": "Southern India"},
+  {"state": "Karnataka", "district_name": "Belagavi", "crop_year": 2021, "season": "Kharif", "crop": "Rice", "area_": 1300, "production_": 4200, "geographic_region": "Southern India"},
+  {"state": "Karnataka", "district_name": "Belagavi", "crop_year": 2020, "season": "Kharif", "crop": "Rice", "area_": 1200, "production_": 4200, "geographic_region": "Southern India"},
+  {"state": "Karnataka", "district_name": "Belagavi", "crop_year": 2019, "season": "Kharif", "crop": "Rice", "area_": 1300, "production_": 4200, "geographic_region": "Southern India"},
+  {"state": "Karnataka", "district_name": "Mandya", "crop_year": 2022, "season": "Rabi", "crop": "Sugarcane", "area_": 1100, "production_": 9500, "geographic_region": "Southern India"},
+  {"state": "Karnataka", "district_name": "Hassan", "crop_year": 2021, "season": "Kharif", "crop": "Millet", "area_": 900, "production_": 2500, "geographic_region": "Southern India"},
+  {"state": "Karnataka", "district_name": "Hassan", "crop_year": 2022, "season": "Kharif", "crop": "Millet", "area_": 1000, "production_": 2500, "geographic_region": "Southern India"},
+  {"state": "Karnataka", "district_name": "Hassan", "crop_year": 2023, "season": "Kharif", "crop": "Millet", "area_": 800, "production_": 2500, "geographic_region": "Southern India"},
+  {"state": "Karnataka", "district_name": "Hassan", "crop_year": 2024, "season": "Kharif", "crop": "Millet", "area_": 700, "production_": 2500, "geographic_region": "Southern India"},
+  {"state": "Karnataka", "district_name": "Hassan", "crop_year": 2025, "season": "Kharif", "crop": "Millet", "area_": 1100, "production_": 2500, "geographic_region": "Southern India"},
+  {"state": "Karnataka", "district_name": "Hassan", "crop_year": 2021, "season": "Kharif", "crop": "Millet", "area_": 900, "production_": 2500, "geographic_region": "Southern India"},
+  {"state": "Karnataka", "district_name": "Mysuru", "crop_year": 2020, "season": "Rabi", "crop": "Maize", "area_": 1200, "production_": 3100, "geographic_region": "Southern India"},
+
+  {"state": "Kerala", "district_name": "Kozhikode", "crop_year": 2023, "season": "Whole Year", "crop": "Coconut", "area_": 2100, "production_": 7500, "geographic_region": "Southern India"},
+  {"state": "Kerala", "district_name": "Ernakulam", "crop_year": 2022, "season": "Kharif", "crop": "Rice", "area_": 900, "production_": 2500, "geographic_region": "Southern India"},
+  {"state": "Kerala", "district_name": "Idukki", "crop_year": 2021, "season": "Whole Year", "crop": "Spices", "area_": 800, "production_": 1800, "geographic_region": "Southern India"},
+  {"state": "Kerala", "district_name": "Kottayam", "crop_year": 2020, "season": "Whole Year", "crop": "Rubber", "area_": 1000, "production_": 3200, "geographic_region": "Southern India"},
+
+  {"state": "Punjab", "district_name": "Ludhiana", "crop_year": 2023, "season": "Rabi", "crop": "Wheat", "area_": 2000, "production_": 5600, "geographic_region": "Northern India"},
+  {"state": "Punjab", "district_name": "Amritsar", "crop_year": 2022, "season": "Kharif", "crop": "Rice", "area_": 1800, "production_": 5000, "geographic_region": "Northern India"},
+  {"state": "Punjab", "district_name": "Patiala", "crop_year": 2021, "season": "Rabi", "crop": "Maize", "area_": 1300, "production_": 2900, "geographic_region": "Northern India"},
+  {"state": "Punjab", "district_name": "Jalandhar", "crop_year": 2020, "season": "Kharif", "crop": "Rice", "area_": 1700, "production_": 4700, "geographic_region": "Northern India"},
+
+  {"state": "Tamil Nadu", "district_name": "Thanjavur", "crop_year": 2023, "season": "Kharif", "crop": "Paddy", "area_": 2500, "production_": 7500, "geographic_region": "Southern India"},
+  {"state": "Tamil Nadu", "district_name": "Madurai", "crop_year": 2022, "season": "Rabi", "crop": "Millet", "area_": 800, "production_": 2100, "geographic_region": "Southern India"},
+  {"state": "Tamil Nadu", "district_name": "Coimbatore", "crop_year": 2021, "season": "Whole Year", "crop": "Sugarcane", "area_": 900, "production_": 8900, "geographic_region": "Southern India"},
+
+  {"state": "Uttar Pradesh", "district_name": "Varanasi", "crop_year": 2023, "season": "Kharif", "crop": "Rice", "area_": 2200, "production_": 6400, "geographic_region": "Northern India"},
+  {"state": "Uttar Pradesh", "district_name": "Kanpur", "crop_year": 2022, "season": "Rabi", "crop": "Wheat", "area_": 1900, "production_": 5300, "geographic_region": "Northern India"},
+  {"state": "Uttar Pradesh", "district_name": "Lucknow", "crop_year": 2021, "season": "Kharif", "crop": "Pulses", "area_": 1200, "production_": 2600, "geographic_region": "Northern India"},
+
+  {"state": "Gujarat", "district_name": "Surat", "crop_year": 2023, "season": "Kharif", "crop": "Cotton", "area_": 1700, "production_": 4500, "geographic_region": "Western India"},
+  {"state": "Gujarat", "district_name": "Rajkot", "crop_year": 2022, "season": "Rabi", "crop": "Groundnut", "area_": 1500, "production_": 3900, "geographic_region": "Western India"},
+  {"state": "Gujarat", "district_name": "Ahmedabad", "crop_year": 2021, "season": "Kharif", "crop": "Rice", "area_": 1000, "production_": 2800, "geographic_region": "Western India"},
+
+  {"state": "Rajasthan", "district_name": "Jaipur", "crop_year": 2023, "season": "Rabi", "crop": "Barley", "area_": 900, "production_": 2100, "geographic_region": "Western India"},
+  {"state": "Rajasthan", "district_name": "Ajmer", "crop_year": 2022, "season": "Kharif", "crop": "Bajra", "area_": 1300, "production_": 2500, "geographic_region": "Western India"},
+  {"state": "Rajasthan", "district_name": "Udaipur", "crop_year": 2021, "season": "Rabi", "crop": "Wheat", "area_": 1000, "production_": 2700, "geographic_region": "Western India"},
+
+  {"state": "West Bengal", "district_name": "Kolkata", "crop_year": 2023, "season": "Kharif", "crop": "Rice", "area_": 2100, "production_": 6000, "geographic_region": "Eastern India"},
+  {"state": "West Bengal", "district_name": "Malda", "crop_year": 2022, "season": "Rabi", "crop": "Jute", "area_": 1000, "production_": 3200, "geographic_region": "Eastern India"},
+  {"state": "West Bengal", "district_name": "Howrah", "crop_year": 2021, "season": "Kharif", "crop": "Pulses", "area_": 1100, "production_": 2900, "geographic_region": "Eastern India"},
+
+  {"state": "Bihar", "district_name": "Patna", "crop_year": 2023, "season": "Kharif", "crop": "Maize", "area_": 1300, "production_": 3500, "geographic_region": "Eastern India"},
+  {"state": "Bihar", "district_name": "Gaya", "crop_year": 2022, "season": "Rabi", "crop": "Wheat", "area_": 1400, "production_": 3900, "geographic_region": "Eastern India"},
+  {"state": "Bihar", "district_name": "Bhagalpur", "crop_year": 2021, "season": "Kharif", "crop": "Rice", "area_": 1200, "production_": 3300, "geographic_region": "Eastern India"},
+
+  {"state": "Madhya Pradesh", "district_name": "Bhopal", "crop_year": 2023, "season": "Rabi", "crop": "Wheat", "area_": 1600, "production_": 4200, "geographic_region": "Central India"},
+  {"state": "Madhya Pradesh", "district_name": "Indore", "crop_year": 2022, "season": "Kharif", "crop": "Soybean", "area_": 1500, "production_": 4300, "geographic_region": "Central India"},
+  {"state": "Madhya Pradesh", "district_name": "Jabalpur", "crop_year": 2021, "season": "Kharif", "crop": "Rice", "area_": 1400, "production_": 3600, "geographic_region": "Central India"},
+
+  {"state": "Assam", "district_name": "Guwahati", "crop_year": 2023, "season": "Kharif", "crop": "Rice", "area_": 2400, "production_": 6700, "geographic_region": "Northeastern India"},
+  {"state": "Assam", "district_name": "Dibrugarh", "crop_year": 2022, "season": "Whole Year", "crop": "Tea", "area_": 1800, "production_": 5400, "geographic_region": "Northeastern India"},
+  {"state": "Assam", "district_name": "Silchar", "crop_year": 2021, "season": "Rabi", "crop": "Pulses", "area_": 1000, "production_": 2600, "geographic_region": "Northeastern India"}
+]
